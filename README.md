@@ -39,7 +39,7 @@ Key elements:
 - Churn analysis by gender
 - Churn rate trends over time
 
-![Customer Churn Overview](Screenshots/Churn_Overview.png)
+!(Screenshots/Churn_Overview.png)
 
 ### 2. Customer Demography
 
