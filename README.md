@@ -54,7 +54,7 @@ Key elements:
 - Customer distribution by geography
 - Credit card category analysis
 
-![Customer Demography](Screenshots/Customer_Demography.png)
+![Customer Demography](Customer_Demography.png)
 
 ### 3. Churn Factors Analysis
 
@@ -66,7 +66,7 @@ Key elements:
 - Exited versus retained customers by age
 - Top 10 exited customers by estimated salary
 
-![Churn Factors Analysis](Screenshots/Churn_Factors_Analysis.png)
+![Churn Factors Analysis](Churn_Factors_Analysis.png)
 
 ### 4. Retention Analysis
 
@@ -80,7 +80,7 @@ Key elements:
 - Retained customers and retention rate by gender and geography
 - Monthly retention rate trend
 
-![Retention Analysis](Screenshots/Retention_Analysis.png)
+![Retention Analysis](Retention_Analysis.png)
 
 ## Key Skills Demonstrated
 
